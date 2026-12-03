@@ -150,10 +150,16 @@ The system supports real-time alphabet prediction, text construction, and speech
 - Support for additional sign languages
 - Better prediction stability in real-world conditions
 
+
+
+## 📸 Project Screenshots
+
+### Dashboard
+<img width="1362" height="746" alt="image" src="https://github.com/user-attachments/assets/f749818f-5276-4ce1-badc-78921b0c35f7" />
+
 ## 👩‍💻 Author
 
 **Harshita Rathi**
-
 B.Tech Computer Science Engineering — AI & Deep Learning
 
 ## 📜 License
