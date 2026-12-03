@@ -1,0 +1,23 @@
+
+# Python virtual environments
+venv/
+venv312/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Secrets and environment variables
+.env
+.env.*
+
+# Temporary files
+*.log
